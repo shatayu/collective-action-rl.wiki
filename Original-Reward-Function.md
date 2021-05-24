@@ -55,11 +55,11 @@ Coordinating Cooperating and Competing:
 
 
 
-        - basic idea behind this is that whether or not a person contributes is based on whether or not they think the group’s work met an expectation of theirs
-        - the initial condition p1 is from the uniform density on [0, 1] independently for different players.
-        - First, we define pt as the expected contribution that the player makes in round t. We draw the actual contribution at from the truncated Gaussian distribution whose mean and standard deviation are equal to pt and 0.2, respectively. If at falls outside the interval [0, 1], we discard it and redraw at until it falls within [0, 1]. Second, we introduce a threshold contribution value X, distinct from A, used for regarding the action to be either cooperative or defective.
-            - X = 0.3 and 0.4 for conditional cooperative behavior
-            - beta = 0.4, A = 0.9
+- basic idea behind this is that whether or not a person contributes is based on whether or not they think the group’s work met an expectation of theirs
+    - the initial condition p1 is from the uniform density on [0, 1] independently for different players.
+    - First, we define pt as the expected contribution that the player makes in round t. We draw the actual contribution at from the truncated Gaussian distribution whose mean and standard deviation are equal to pt and 0.2, respectively. If at falls outside the interval [0, 1], we discard it and redraw at until it falls within [0, 1]. Second, we introduce a threshold contribution value X, distinct from A, used for regarding the action to be either cooperative or defective.
+        - X = 0.3 and 0.4 for conditional cooperative behavior
+        - beta = 0.4, A = 0.9
 - we use Bush-Mosteller to decide whether to be competitive or cooperative, and then use Q-Learning to tune the exact contribution
 
 How This Applies to Our Game
