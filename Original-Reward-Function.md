@@ -29,10 +29,12 @@ Context:
 ![The “level 0” behavior for agents is to just greedily select the future state (s’) with the highest expected reward (P(future state) * (Utility(future state) + decay factor * future actions’ utility))](https://paper-attachments.dropbox.com/s_FEBC25188D2323EB7EFDC932CB8DEDEA4947F0E5A25A1ED71AC2BB4DCDA138CF_1571411098250_image.png)
 
 - from this, they can develop a recursively defined behavior
+
 ![pretty similar to the “level 0” behavior; it’s just that the policy (π) has been influenced by the prior rounds](https://paper-attachments.dropbox.com/s_FEBC25188D2323EB7EFDC932CB8DEDEA4947F0E5A25A1ED71AC2BB4DCDA138CF_1571411244327_image.png)
 
 - the other agent is treated as a part of the environment, something which is factored in when calculating P(s’|s, a’) since the other agent is part of the current state (s)
-    - 
+
+
 ![P(s’, s, a) is really the probability of arriving at a future state times the probability that the other agent will take the action that will allow them to arrive at the future state](https://paper-attachments.dropbox.com/s_FEBC25188D2323EB7EFDC932CB8DEDEA4947F0E5A25A1ED71AC2BB4DCDA138CF_1571411903707_image.png)
 
 - just because these agents are selfishly planning doesn’t mean that they are actively opposing each other; it is possible that agents all develop norms that collectively help everyone
@@ -46,6 +48,7 @@ Coordinating Cooperating and Competing:
 - From there, can use any sort of strategy (e.g. tit-for-tat learning) to pick what action agent should choose
     - choice 1: tit-for-tat learning
     - choice 2: Bush-Mosteller
+
 ![probability for cooperating for public goods game](https://journals.plos.org/ploscompbiol/article/file?type=thumbnail&id=info:doi/10.1371/journal.pcbi.1005034.e021)
 
 ![the stimulus (s) is based on whether or not the player’s actual payoff met some aspiration (expectation)](https://journals.plos.org/ploscompbiol/article/file?type=thumbnail&id=info:doi/10.1371/journal.pcbi.1005034.e002)
